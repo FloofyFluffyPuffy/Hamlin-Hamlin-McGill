@@ -17,6 +17,29 @@
 }
 
 
+.HomeHero {
+  background-image: url(/assets/AlbuquerqueSkyView.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 html {
   scroll-behavior: smooth;
 }

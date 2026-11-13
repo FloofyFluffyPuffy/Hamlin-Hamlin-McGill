@@ -2,7 +2,9 @@ import React from 'react'
 
 const HomeHero = () => {
   return (
-    <div>HomeHero</div>
+    <section className='HomeHero h-screen bg-amber-300'>
+      <p>AHWE</p>
+    </section>
   )
 }
 
