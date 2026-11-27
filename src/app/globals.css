@@ -18,7 +18,9 @@
 
 
 .HomeHero {
-  background-image: url(/assets/AlbuquerqueSkyView.png);
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    url(/assets/AlbuquerqueSkyView.png);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;

@@ -3,6 +3,7 @@ import { Inter, Montserrat } from "next/font/google";
 import "./globals.css";
 import { ContextProvider } from "./Context/Provider";
 import Header from "@/components/Layouts/Header";
+import Footer from "@/components/Layouts/Footer";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <ContextProvider>
         <Header/>
       {children}
+      <Footer/>
       </ContextProvider>
       </body>
     </html>
